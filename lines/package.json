@@ -1,9 +1,8 @@
 {
   "name": "lines",
   "version": "1.0.0",
-  "main": "index.js",
   "scripts": {
-    "start": "npx parcel index.html"
+    "start": "parcel index.html"
   },
   "keywords": [],
   "author": "",
@@ -15,6 +14,11 @@
     "three": "^0.174.0"
   },
   "devDependencies": {
+    "buffer": "^6.0.3",
+    "parcel": "^2.16.4",
     "typescript": "^5.8.2"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
   }
 }
